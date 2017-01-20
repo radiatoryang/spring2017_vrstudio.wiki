@@ -51,7 +51,7 @@ GAMEY-GAMES (kinda obvious, but pretty popular and kinda interesting)
 - Vanishing Realms (boring generic whatever fantasy RPG but it's popular for some reason)
 - AudioShield (procedural music rhythm action, attempt at AudioSurf in VR, supposed to resemble human dancing)
 
-SHOOTERS (super super obvious concepts, but very polished)
+SHOOTERS (super super obvious concepts, but very polished and very popular)
 
 - Space Pirate Trainer (very "pure" shooter that's interesting for a while)
 - Raw Data (polished shooter loaded with a lot of crap / "content")
