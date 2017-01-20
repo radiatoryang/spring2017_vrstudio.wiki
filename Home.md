@@ -16,7 +16,7 @@ VR EQUIPMENT OPTIONS
 - bring your laptop to class next week
 - install the latest Unity on your laptop; MAC USERS, MAKE SURE YOU INSTALL THE WINDOWS BUILD TARGET
 - sign-up to the class Slack (link at the top)
-- watch Star Trek The Next Generation episode 1x15 “11001001” (free on Hulu: http://www.hulu.com/watch/441981)
+- watch Star Trek The Next Generation episode 1x15 “11001001” (available on Netflix, Hulu, and the "internet")
 - play the "required playing" below
 
 ## REQUIRED PLAYING
