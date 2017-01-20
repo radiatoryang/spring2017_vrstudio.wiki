@@ -27,9 +27,8 @@ VR EQUIPMENT OPTIONS
 ### START WITH:
 - The Lab
 
-### THEN PLAY AT LEAST 10 MINUTES OF EACH:
+### THEN PLAY AT LEAST 15 MINUTES OF EACH:
 - TiltBrush
-- Google Earth
 - Fantastic Contraption
 
 ### THEN PICK 4+ FROM THIS LIST AND PLAY, ACCORDING TO YOUR OWN INTERESTS:
@@ -38,7 +37,6 @@ NARRATIVE (looking at stuff, environmental storytelling)
 
 - Allumette 
 - Price of Freedom
-- Diorama no. 3
 
 SHOUT-AT-YOU-AND-DO-STUFF (active performative narrative)
 
@@ -56,7 +54,9 @@ SHOOTERS (super super obvious, but very polished)
 - Raw Data
 - AudioShield
 
-EXPERIMENTAL (avant-garde weird conceptual)
+EXPERIMENTAL (not-games that are possibly more interesting than the games)
 
 - Lune
 - Blortasia
+- Google Earth
+- Diorama no. 3
