@@ -31,28 +31,29 @@ VR EQUIPMENT OPTIONS
 
 ### THEN PICK 4+ FROM THIS LIST AND PLAY, ACCORDING TO YOUR OWN INTERESTS:
 
-NARRATIVE (passive looking at stuff, environmental storytelling)
+NARRATIVE (looking at stuff, environmental storytelling)
 
 - Allumette 
 - Price of Freedom
+- Diorama no. 3
 
-SHOUT-AT-YOU-AND-DO-STUFF (more active narrative)
+SHOUT-AT-YOU-AND-DO-STUFF (active performative narrative)
 
 - Accounting
 - Job Simulator
 
-GAMEY-GAMES (kinda obvious, but popular and interesting)
+GAMEY-GAMES (kinda obvious, but pretty popular and kinda interesting)
 
 - Budget Cuts Demo
 - Vanishing Realms
 
-SHOOTERS (super super obvious)
+SHOOTERS (super super obvious, but very polished)
 
 - Space Pirate Trainer
 - Raw Data
+- AudioShield
 
-EXPERIMENTAL (avant garde weird conceptual)
+EXPERIMENTAL (avant-garde weird conceptual)
 
 - Lune
 - Blortasia
-- Diorama
