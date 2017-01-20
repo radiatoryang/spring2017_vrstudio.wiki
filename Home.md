@@ -49,7 +49,7 @@ GAMEY-GAMES (kinda obvious, but pretty popular and kinda interesting)
 
 - Budget Cuts Demo (stealth fps with novel movement mechanic)
 - Vanishing Realms (boring generic whatever fantasy RPG but it's popular for some reason)
-- AudioShield (AudioSurf in VR, supposed to resemble human dancing)
+- AudioShield (procedural music rhythm action, attempt at AudioSurf in VR, supposed to resemble human dancing)
 
 SHOOTERS (super super obvious concepts, but very polished)
 
