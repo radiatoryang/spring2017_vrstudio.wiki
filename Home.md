@@ -37,28 +37,30 @@ homework goes below here
 
 NARRATIVE (looking at stuff, environmental storytelling)
 
-- Allumette 
-- Price of Freedom
+- Allumette (very pretty well-animated sit-and-watch pixar-ish 20 minute short... peep the clouds in this, srsly)
+- Price of Freedom (pretty well-done murder mystery conspiracy thriller "read a bunch of stuff" sim)
 
-SHOUT-AT-YOU-AND-DO-STUFF (active performative narrative)
+SHOUT-AT-YOU-AND-DO-STUFF (active performative narrative, voice over yells at you and you do stuff and it reacts to you)
 
-- Accounting
-- Job Simulator
+- Accounting (comedy, by one of the Stanley Parable designers + Rick and Morty creator)
+- Job Simulator (comedy, current critical and commercial darling, lots of stuff to do)
 
 GAMEY-GAMES (kinda obvious, but pretty popular and kinda interesting)
 
-- Budget Cuts Demo
-- Vanishing Realms
+- Budget Cuts Demo (stealth fps with novel movement mechanic)
+- Vanishing Realms (boring generic whatever fantasy RPG but it's popular for some reason)
+- AudioShield (AudioSurf in VR, supposed to resemble human dancing)
 
-SHOOTERS (super super obvious, but very polished)
+SHOOTERS (super super obvious concepts, but very polished)
 
-- Space Pirate Trainer
-- Raw Data
-- AudioShield
+- Space Pirate Trainer (very "pure" shooter that's interesting for a while)
+- Raw Data (polished shooter loaded with a lot of crap / "content")
+- Arizona Sunshine (fancy graphics zombie whatever)
+- Serious Sam VR (exactly what it sounds like)
 
 EXPERIMENTAL (not-games that are possibly more interesting than the games)
 
 - Lune
 - Blortasia
-- Google Earth
+- Google Earth (try it with safeguards both on and off)
 - Diorama no. 3
