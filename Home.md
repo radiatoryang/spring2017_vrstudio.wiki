@@ -22,6 +22,7 @@ VR EQUIPMENT OPTIONS
 ## REQUIRED PLAYING
 - many of you haven't used a Vive, or any VR device before... **you should spend at least 2 hours in VR** to start to understand what it feels like, or else you can't really design for it?
 - after every hour, TAKE A BREAK! if you feel dizzy or uncomfortable, TAKE A BREAK! etc
+- to browse Steam inside VR, press the bottom button on the Vive controller
 
 ### START WITH:
 - The Lab
