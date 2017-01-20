@@ -11,8 +11,10 @@ VR EQUIPMENT OPTIONS
 - Google Cardboard (use your own phone; buy a viewer for $5-15)
 
 ***
+homework goes below here
+***
 
-# WEEK 1: intro to VR
+# WEEK 1: intro to VR, due Jan 30
 - bring your laptop to class next week
 - install the latest Unity on your laptop; MAC USERS, MAKE SURE YOU INSTALL THE WINDOWS BUILD TARGET
 - sign-up to the class Slack (link at the top)
