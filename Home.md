@@ -12,4 +12,48 @@ VR EQUIPMENT OPTIONS
 
 ***
 
+# WEEK 1: intro to VR
+- bring your laptop to class next week
+- install the latest Unity on your laptop; MAC USERS, MAKE SURE YOU INSTALL THE WINDOWS BUILD TARGET
+- sign-up to the class Slack (link at the top)
+- watch Star Trek The Next Generation episode 1x15 “11001001” (free on Hulu: http://www.hulu.com/watch/441981)
+- play the "required playing" below
 
+## REQUIRED PLAYING
+- many of you haven't used a Vive, or any VR device before... **you should spend at least 2 hours in VR** to understand what it feels like, or else you can't really design for it?
+
+### START WITH:
+- The Lab
+
+### THEN PLAY AT LEAST 10-15 MINUTES OF EACH:
+- TiltBrush
+- Fantastic Contraption
+- Job Simulator
+
+### THEN PICK 3+ FROM THIS LIST, ACCORDING TO YOUR OWN INTERESTS:
+
+NARRATIVE
+
+- Allumette 
+- Price of Freedom
+
+SHOUT-AT-YOU-AND-DO-STUFF
+
+- Accounting
+- Job Simulator
+
+GAMEY-GAMES
+
+- Budget Cuts Demo
+- Vanishing Realms
+
+SHOOTERS
+
+- Space Pirate Trainer
+- Raw Data
+
+EXPERIMENTAL
+
+- Lune
+- Blortasia
+- Diorama
