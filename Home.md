@@ -31,7 +31,7 @@ VR EQUIPMENT OPTIONS
 
 ### THEN PICK 4+ FROM THIS LIST AND PLAY, ACCORDING TO YOUR OWN INTERESTS:
 
-NARRATIVE (passive looking at stuff)
+NARRATIVE (passive looking at stuff, environmental storytelling)
 
 - Allumette 
 - Price of Freedom
