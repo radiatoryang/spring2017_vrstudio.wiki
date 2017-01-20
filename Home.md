@@ -28,31 +28,30 @@ VR EQUIPMENT OPTIONS
 ### THEN PLAY AT LEAST 10-15 MINUTES OF EACH:
 - TiltBrush
 - Fantastic Contraption
-- Job Simulator
 
 ### THEN PICK 3+ FROM THIS LIST, ACCORDING TO YOUR OWN INTERESTS:
 
-NARRATIVE
+NARRATIVE (passive looking at stuff)
 
 - Allumette 
 - Price of Freedom
 
-SHOUT-AT-YOU-AND-DO-STUFF
+SHOUT-AT-YOU-AND-DO-STUFF (more active narrative)
 
 - Accounting
 - Job Simulator
 
-GAMEY-GAMES
+GAMEY-GAMES (kinda obvious, but popular and interesting)
 
 - Budget Cuts Demo
 - Vanishing Realms
 
-SHOOTERS
+SHOOTERS (super super obvious)
 
 - Space Pirate Trainer
 - Raw Data
 
-EXPERIMENTAL
+EXPERIMENTAL (avant garde weird conceptual)
 
 - Lune
 - Blortasia
