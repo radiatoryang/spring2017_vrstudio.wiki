@@ -21,7 +21,7 @@ VR EQUIPMENT OPTIONS
 
 ## REQUIRED PLAYING
 - many of you haven't used a Vive, or any VR device before... **you should spend at least 2 hours in VR** to start to understand what it feels like, or else you can't really design for it?
-- if you feel dizzy, TAKE A BREAK! IT IS OK TO TAKE A BREAK
+- **if you feel uncomfortable or dizzy, then TAKE A BREAK!!!** IT IS OK TO TAKE A BREAK
 
 ### START WITH:
 - The Lab
