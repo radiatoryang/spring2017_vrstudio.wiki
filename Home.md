@@ -20,7 +20,8 @@ VR EQUIPMENT OPTIONS
 - play the "required playing" below
 
 ## REQUIRED PLAYING
-- many of you haven't used a Vive, or any VR device before... **you should spend at least 2 hours in VR** to understand what it feels like, or else you can't really design for it?
+- many of you haven't used a Vive, or any VR device before... **you should spend at least 2 hours in VR** to start to understand what it feels like, or else you can't really design for it?
+- if you feel dizzy, TAKE A BREAK! IT IS OK TO TAKE A BREAK
 
 ### START WITH:
 - The Lab
