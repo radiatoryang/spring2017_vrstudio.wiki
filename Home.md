@@ -26,14 +26,14 @@ homework goes below here
 - after every hour, TAKE A BREAK! if you feel dizzy or uncomfortable, TAKE A BREAK! etc
 - to browse Steam inside VR, press the bottom button on the Vive controller
 
-#### START WITH:
+#### 1. START WITH:
 - The Lab
 
-#### THEN PLAY AT LEAST 15 MINUTES OF EACH:
+#### 2. THEN PLAY AT LEAST 15 MINUTES OF EACH:
 - TiltBrush
 - Fantastic Contraption
 
-#### THEN PICK 4+ FROM THIS LIST AND PLAY, ACCORDING TO YOUR OWN INTERESTS:
+#### 3. THEN PICK 4 OR MORE THINGS FROM THIS LIST AND PLAY THEM, ACCORDING TO YOUR OWN INTERESTS:
 
 NARRATIVE (looking at stuff, environmental storytelling)
 
