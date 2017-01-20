@@ -1,2 +1,3 @@
 - join the class Slack: https://nyuvrstudiospring2017.slack.com
 - sign-up with your @nyu.edu e-mail
+- we will use this Slack instead of e-mail
