@@ -22,7 +22,7 @@ homework goes below here
 - play the "required playing" below
 
 ## REQUIRED PLAYING
-- many of you haven't used a Vive, or any VR device before... **you MUST spend at least 1-2 hours in VR**
+- many of you haven't used a Vive, or any VR device before... **you MUST spend at least 1-2 hours in the Vive**
 - after every hour, TAKE A BREAK! if you feel dizzy or uncomfortable, TAKE A BREAK! etc
 - to browse Steam inside VR, press the bottom button on the Vive controller
 
