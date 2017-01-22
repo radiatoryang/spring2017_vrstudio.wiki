@@ -15,13 +15,18 @@ homework goes below here
 ***
 
 # WEEK 1: intro to VR, due Jan 30
-- bring your laptop to class next week
-- install the latest Unity on your laptop; MAC USERS, MAKE SURE YOU INSTALL THE WINDOWS BUILD TARGET
-- sign-up to the class Slack (link at the top)
-- watch Star Trek The Next Generation episode 1x15 “11001001” (available on Netflix, Hulu, and the "internet")
-- play the "required playing" below
 
-## REQUIRED PLAYING
+- bring your laptop to class from now on
+- install the latest Unity (v5.5) on your laptop; MAC USERS, MAKE SURE YOU INSTALL THE WINDOWS BUILD TARGET
+- sign-up to the class Slack (link at the top)
+
+![](https://camo.githubusercontent.com/1d4268836bb77a2669542903ec293ee57901ba0d/687474703a2f2f666163756c74792e77617368696e67746f6e2e6564752f736d636f68656e2f3332302f706c61746f73636176652e676966)
+
+- build a simple non-VR "cave allegory" in Unity ([Allegory of the Cave video](https://www.youtube.com/watch?v=UQfRdl3GTw4), [Wikipedia article](https://en.wikipedia.org/wiki/Allegory_of_the_Cave)) (terrain tool is banned; prototype it with cubes, a shadow-casting point light + particle system as a "fire")
+- watch Star Trek The Next Generation episode 1x15 “11001001” (available on Netflix, Hulu, and the "internet")
+- play the "required playing" below:
+
+## WEEK 1 REQUIRED PLAYING
 - many of you haven't used a Vive, or any VR device before... **you MUST spend at least 1-2 hours in the Vive**
 - after every hour, TAKE A BREAK! if you feel dizzy or uncomfortable, TAKE A BREAK! etc
 - to browse Steam inside VR, press the bottom button on the Vive controller
