@@ -22,7 +22,11 @@ homework goes below here
 
 ![](https://camo.githubusercontent.com/1d4268836bb77a2669542903ec293ee57901ba0d/687474703a2f2f666163756c74792e77617368696e67746f6e2e6564752f736d636f68656e2f3332302f706c61746f73636176652e676966)
 
-- practice/demonstrate Unity3D skills by building a simple non-VR "cave allegory" in Unity ([Allegory of the Cave video](https://www.youtube.com/watch?v=UQfRdl3GTw4), [Wikipedia article](https://en.wikipedia.org/wiki/Allegory_of_the_Cave)) (terrain tool is banned; instead, gray-box it with cubes, a shadow-casting point light + particle system as a "fire", add simple code to make puppets move back and forth)
+- practice/demonstrate Unity3D skills by building a simple non-VR "cave allegory" in Unity ([Allegory of the Cave video](https://www.youtube.com/watch?v=UQfRdl3GTw4), [Wikipedia article](https://en.wikipedia.org/wiki/Allegory_of_the_Cave)) terrain tool is banned; instead, gray-box it with cubes
+     - add a shadow-casting point light + particle system as a "fire"
+     - add simple code to make puppets move back and forth
+     - add world-space canvas Text objects to label each part of the cave
+     - up to you whether to do a "diorama" side-on cutaway camera, or a "first person" camera
 - watch Star Trek The Next Generation episode 1x15 “11001001” (available on Netflix, Hulu, and the "internet")
 - play the "required playing" below:
 
