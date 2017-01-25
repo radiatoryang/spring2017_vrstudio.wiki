@@ -61,7 +61,6 @@ SHOOTERS (super super obvious concepts, but very polished and very popular)
 - Space Pirate Trainer (very "pure" shooter that's interesting for a while)
 - Raw Data (polished shooter loaded with a lot of crap / "content")
 - Arizona Sunshine (fancy graphics zombie whatever)
-- Serious Sam VR (exactly what it sounds like)
 
 EXPERIMENTAL (not-games that are possibly more interesting than the games)
 
