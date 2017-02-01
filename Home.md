@@ -30,6 +30,7 @@ homework goes below here
 	- angle sensing: let player nod yes or shake head no, in response to questions?
 	- angular velocity: breaking boards with headbutt?
 
+- technical hint: use Camera.main.transform.position / Camera.main.transform.rotation to track the HMD in-game... you can also parent a trigger to the camera object, to detect when things enter it?... or parent a physics joint to the head, to make like an elephant trunk? etc.
 - TRY TO TEST A BUILD ON THE VIVE BEFORE YOU GO HOME TODAY
 
 ***
