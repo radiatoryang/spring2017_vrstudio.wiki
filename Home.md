@@ -25,6 +25,12 @@ homework goes below here
 	- angle sensing: let player nod yes or shake head no, in response to questions?
 	- angular velocity: breaking boards with headbutt?
 
+- TRY TO TEST A BUILD ON THE VIVE BEFORE YOU GO HOME TODAY
+
+***
+
+***
+
 # WEEK 1: intro to VR, due Jan 30
 
 - bring your laptop to class from now on
