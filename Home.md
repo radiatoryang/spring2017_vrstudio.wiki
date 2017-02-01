@@ -15,7 +15,12 @@ homework goes below here
 ***
 
 # WEEK 2: my first VR thing, due Feb 6
-- read ["A Brief History of Virtual Reality"](http://mycours.es/gamedesign2016/presentations/a-brief-history-of-virtual-reality/), and actually watch the videos too!!
+- read ["A Brief History of Virtual Reality"](http://mycours.es/gamedesign2016/presentations/a-brief-history-of-virtual-reality/), and actually watch the videos too!! stuff that we'll discuss next week:
+
+        - is large format painting ACTUALLY part of a tradition of VR?
+        - is Disneyland a virtual reality? agree or disagree? why or why not?
+        - moving images like panoramas / 3D movies / sensoramas == dignified respected art form?
+
 - using native Unity VR, prototype a very simple VR scene using only HMD position / rotation... **bonus points if it is inspired by one of the historical precedents from "Brief History of VR" reading**
 
 	- some examples...
