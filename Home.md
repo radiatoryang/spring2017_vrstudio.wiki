@@ -19,7 +19,7 @@ homework goes below here
 
         - is large format painting ACTUALLY part of a tradition of VR?
         - is Disneyland a virtual reality? agree or disagree? why or why not?
-        - moving images like panoramas / 3D movies / sensoramas == dignified respected art form?
+        - moving images like panoramas / 3D movies / sensoramas == dignified respected art form? not really?... what do you think prevented wider adoption of those technologies?
 
 - using native Unity VR, prototype a very simple VR scene using only HMD position / rotation... **bonus points if it is inspired by one of the historical precedents from "Brief History of VR" reading**
 
