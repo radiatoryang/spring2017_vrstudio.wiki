@@ -18,7 +18,7 @@ homework goes below here
 - read ["A Brief History of Virtual Reality"](http://mycours.es/gamedesign2016/presentations/a-brief-history-of-virtual-reality/), and actually watch the videos too!!
 - using native Unity VR, prototype a very simple VR scene using only HMD position / rotation... **bonus points if it is inspired by one of the historical precedents from "Brief History of VR" reading**
 
-        - some examples...
+	- some examples...
 	- experiential: on a road surrounded by traffic?
 	- vehicle: on a boat sailing along a canal? on a bus?
 	- physics: parent a long nose to camera, make player balance things on nose?
