@@ -18,7 +18,7 @@ homework goes below here
 ### watch VR design guidelines from Mike Alger for Google: ["VR Interface Design Pre-Visualisation Methods"](https://www.youtube.com/watch?v=id86HeV-Vb8), be ready to discuss:
 - are there any guidelines that strike you as "yes, perfect, this is so on point", and are there any that make you go "uhhhh no that's wrong"?
 - he's making an argument for "pre-vis" design methods, e.g. paper prototyping or something, before going into VR... do you think you would paper prototype your VR experiences? why / when / why not?
-- imagine one possible application of VR outside of video games / entertainment... what would that VR tool do, and what would that interface look like? BRING A ROUGH SKETCH TO CLASS!
+- imagine one possible application of VR outside of video games / entertainment... what would that VR tool do, and what would that interface look like? BRING A ROUGH SKETCH TO CLASS, and USE THE GUIDELINES FOR YOUR SKETCH!
 
 ### use the Gaze
 - based on the code we discussed in class, build a short small VR prototype with a GAZE INTERACTION
