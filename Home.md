@@ -14,6 +14,20 @@ VR EQUIPMENT OPTIONS
 homework goes below here
 ***
 
+# WEEK 3: gaze power! due Feb 13
+### watch VR design guidelines from Mike Alger for Google: ["VR Interface Design Pre-Visualisation Methods"](https://www.youtube.com/watch?v=id86HeV-Vb8), be ready to discuss:
+- are there any guidelines that strike you as "yes, perfect, this is so on point", and are there any that make you go "uhhhh no that's wrong"?
+- he's making an argument for "pre-vis" design methods, e.g. paper prototyping or something, before going into VR... do you think you would paper prototype your VR experiences? why / when / why not?
+- imagine one possible application of VR outside of video games / entertainment... what would that VR tool do, and what would that interface look like? BRING A ROUGH SKETCH TO CLASS!
+
+### use the Gaze
+- based on the code we discussed in class, build a short small VR prototype with a GAZE INTERACTION
+- the GAZE INTERACTION should be (1) obvious, respond to being gazed at, (2) non-instantaneous (e.g. it should take like 1 second for it to register)
+- you can build on top of previous week's homework if you want, and augment your previous concept... or make something different if you want
+
+***
+***
+
 # WEEK 2: my first VR thing, due Feb 6
 - read ["A Brief History of Virtual Reality"](http://mycours.es/gamedesign2016/presentations/a-brief-history-of-virtual-reality/), and actually watch the videos too!! stuff that we'll discuss next week:
 
