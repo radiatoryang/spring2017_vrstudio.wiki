@@ -6,7 +6,7 @@ These are VR usability / design guidelines for avoiding simulation sickness for 
 Most plugins won't even let you do this directly anymore... don't hack around it, either
 
 ### Never accelerate
-Acceleration is the rate of change of velocity. Changes in acceleration are supposed to trigger our proprioception. (e.g. you really feel when a plane take-offs and lands, but not when it cruises at constant speed... on a moving train, you don't feel like you're moving at all)
+Acceleration is the rate of change of velocity. Changes in acceleration are supposed to trigger our proprioception. (e.g. you really feel when a plane take-offs and lands, but not when it cruises at constant speed... on a moving train, you don't feel like you're moving at all, and you rely more on visual monocular cues to understand relative motion)
 
 ![](https://dl.dropboxusercontent.com/u/19887116/pics/relative_motion.jpg)
 
