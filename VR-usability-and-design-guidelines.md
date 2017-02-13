@@ -1,4 +1,4 @@
-These are VR usability / design guidelines for avoiding simulation sickness for most users. Obviously if you want to do something experimental or risky, feel free to ignore these guidelines.
+These are VR usability / design guidelines for avoiding simulation sickness for most users. Obviously if you want to do something experimental or risky, feel free to ignore these guidelines. These are based on a lot of accumulated research in VR over the past few years. Mike Alger's research has been super helpful, see ["VR Interface Design Pre-Visualisation Methods"](https://www.youtube.com/watch?v=id86HeV-Vb8)
 
 # NEVERs:
 
