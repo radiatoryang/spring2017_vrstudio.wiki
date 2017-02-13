@@ -51,7 +51,7 @@ To focus on very close objects, you basically have to cross your eyes... far obj
 - VR users are good at knowing when and when NOT to stick heads or hands into things. They will often duck their head for low clearance, avoid virtual walls, etc. Don't worry about this too much
 
 ### Should: distribute your UI throughout the world
-- comfortable UI is ~1.3 meters in front of user, 15-50 degrees below eye level
+- the most comfortable UI is ~1.3 meters in front of user, 15-50 degrees below eye level (looking down is easier than looking up)
 - 100 degree arc in front of user = easy to see
 - 150 degree arc in front of user = comfortable head turning movement
 - 200 degree arc in front of user = have to strain neck a little bit, OK for short times
