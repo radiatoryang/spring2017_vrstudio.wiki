@@ -10,7 +10,7 @@ Acceleration is the rate of change of velocity. Changes in acceleration are supp
 
 if you must move the user, either (a) accelerate to full speed instanteously and brake instaneously, or (b) teleport. There's also theories that slow acceleration with slow top speeds can be OK
 
-![](https://dl.dropboxusercontent.com/u/19887116/pics/relative_motion.jpg =250x)
+<img src="https://dl.dropboxusercontent.com/u/19887116/pics/relative_motion.jpg" alt="Drawing" style="width: 200px; float: left"/>
 
 ### Never move the camera without permission / no screenshake (!!!)
 Anything that "changes the horizon" is bad, stuff like jumping / flying / rolling... 
