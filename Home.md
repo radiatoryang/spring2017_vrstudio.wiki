@@ -4,6 +4,8 @@
 
 ***
 
+VR USABILITY AND DESIGN GUIDELINES: https://github.com/radiatoryang/spring2017_vrstudio/wiki/VR-usability-and-design-guidelines
+
 VR EQUIPMENT OPTIONS
 
 - Oculus DK2s (has no motion controller, but Brendan can check one out to you for the semester; see info and install guide in sidebar to the right -->)
