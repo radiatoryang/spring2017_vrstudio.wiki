@@ -5,11 +5,13 @@ These are VR usability / design guidelines for avoiding simulation sickness for 
 ### Never interrupt motion tracking
 Most plugins won't even let you do this directly anymore... don't hack around it, either
 
-### Never accelerate
+### Never "reasonably" accelerate / smooth player movement
 
 Acceleration is the rate of change of velocity. Changes in acceleration are supposed to trigger our proprioception. (e.g. you really feel when a plane take-offs and lands, but not when it cruises at constant speed... on a moving train, you don't feel like you're moving at all, and you rely more on visual monocular cues to understand relative motion)
 
 if you must move the user, either (a) accelerate to full speed instanteously and brake instaneously, or (b) teleport. There's also theories that slow acceleration with slow top speeds can be OK
+
+This is very different from video game feel, where we often ease in / ease out, or smooth movements a lot... in VR, never smooth the player's movement
 
 ### Never move the camera without permission / no screenshake (!!!)
 Anything that "changes the horizon" is bad, stuff like jumping / flying / rolling... 
