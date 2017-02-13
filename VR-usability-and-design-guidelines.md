@@ -6,11 +6,12 @@ These are VR usability / design guidelines for avoiding simulation sickness for 
 Most plugins won't even let you do this directly anymore... don't hack around it, either
 
 ### Never accelerate
+
+<img src="https://dl.dropboxusercontent.com/u/19887116/pics/relative_motion.jpg" style="width: 100px; float: left"/>
+
 Acceleration is the rate of change of velocity. Changes in acceleration are supposed to trigger our proprioception. (e.g. you really feel when a plane take-offs and lands, but not when it cruises at constant speed... on a moving train, you don't feel like you're moving at all, and you rely more on visual monocular cues to understand relative motion)
 
 if you must move the user, either (a) accelerate to full speed instanteously and brake instaneously, or (b) teleport. There's also theories that slow acceleration with slow top speeds can be OK
-
-<img src="https://dl.dropboxusercontent.com/u/19887116/pics/relative_motion.jpg" alt="Drawing" style="width: 200px; float: left"/>
 
 ### Never move the camera without permission / no screenshake (!!!)
 Anything that "changes the horizon" is bad, stuff like jumping / flying / rolling... 
