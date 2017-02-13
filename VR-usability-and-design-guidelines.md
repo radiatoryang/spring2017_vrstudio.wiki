@@ -48,11 +48,14 @@ To focus on very close objects, you basically have to cross your eyes... far obj
 - VR users are good at knowing when and when NOT to stick heads or hands into things. They will often duck their head for low clearance, avoid virtual walls, etc. Don't worry about this too much
 
 ### Should: distribute your UI throughout the world
-- if it isn't important right now, then hide it; UI should be CONTEXTUAL
 - comfortable UI is ~1.3 meters in front of user, 15-50 degrees below eye level
+- 100 degree arc in front of user = easy to see
 - 150 degree arc in front of user = comfortable head turning movement
 - 200 degree arc in front of user = have to strain neck a little bit, OK for short times
 - outside of 200 degree arc = have to really turn body to see, uncomfortable
+
+### Should: make your UI dynamically contextual / situational
+if a UI element isn't important at the current time or current context, then hide it... in general, use proximity and measure distance between objects... hide distant elements so you don't clutter the world. In Unity, use Vector3.Distance() to easily measure the distance between two points.
 
 ### Should: UI interface raycasts (gaze, laser pointers) should fire in "cones" so that the raycast gets "thicker" in the distance
 In Unity, you can use Vector3.Angle() to measure the degrees between two directions, and then use a Raycast or Spherecast to confirm a line of sight
