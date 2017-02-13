@@ -38,6 +38,8 @@ To focus on very close objects, you basically have to cross your eyes... far obj
 
 ***
 
+![](https://dl.dropboxusercontent.com/u/19887116/pics/alger_fov.gif)
+
 # SHOULDs
 
 ### Should: embrace intangibility
