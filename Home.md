@@ -26,9 +26,9 @@ homework goes below here
 
 - discussion questions TBA
 
-### make a motion controller interaction prototype
+### make a SMALL and SIMPLE motion controller interaction prototype
 
-- use the controller interaction in an existing or a new prototype! you have access to controller position, controller rotation, button presses, triggers, haptics (rumble)
+- use the controller interaction in an existing or a new prototype... remember, you have access to controller position, controller rotation, button presses, triggers, haptics (rumble), all of those are interesting
 - see in-class examples: 
    - [BasicPickup.cs](https://github.com/radiatoryang/spring2017_vrstudio/blob/master/week04_controllers/Assets/scripts/BasicPickup.cs) shows getting direct access to the controller to get specific buttons
    - [InteractionPickup.cs](https://github.com/radiatoryang/spring2017_vrstudio/blob/master/week04_controllers/Assets/scripts/InteractionPickup.cs) simplifies it via Valve's "InteractionSystem" which lets you 2D debug on your laptop too
