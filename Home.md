@@ -33,6 +33,7 @@ homework goes below here
    - [BasicPickup.cs](https://github.com/radiatoryang/spring2017_vrstudio/blob/master/week04_controllers/Assets/scripts/BasicPickup.cs) shows getting direct access to the controller to get specific buttons
    - [InteractionPickup.cs](https://github.com/radiatoryang/spring2017_vrstudio/blob/master/week04_controllers/Assets/scripts/InteractionPickup.cs) simplifies it via Valve's "InteractionSystem" which lets you 2D debug on your laptop too
    - if you're using the Valve InteractionSystem, make sure you read the [documentation PDF](https://github.com/radiatoryang/spring2017_vrstudio/blob/master/week04_controllers/Assets/SteamVR/InteractionSystem/InteractionSystem.pdf) to learn more about it
+   - feel free to play with the other sample code that's included with the InteractionSystem... see /InteractionSystem/Samples/Scenes/
 
 ***
 ***
