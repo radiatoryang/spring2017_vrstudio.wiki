@@ -16,6 +16,26 @@ VR EQUIPMENT OPTIONS
 homework goes below here
 ***
 
+# WEEK 4: controllerz! due Feb 22
+
+### NO CLASS ON MONDAY, FEB 20
+
+- if you will be gone on Wednesday Feb 22, you should find a midterm / final project group right now!!
+
+### watch ["Designing for Room Scale VR"](https://www.youtube.com/watch?v=U8mku0JvuLI) by the Job Simulator devs (Owlchemy Labs) 
+
+- discussion questions TBA
+
+### make a motion controller interaction prototype
+
+- use the controller interaction in an existing or a new prototype! you have access to controller position, controller rotation, button presses, triggers, haptics (rumble)
+- see in-class examples: 
+   - [BasicPickup.cs](https://github.com/radiatoryang/spring2017_vrstudio/blob/master/week04_controllers/Assets/scripts/BasicPickup.cs) shows getting direct access to the controller to get specific buttons
+   - [InteractionPickup.cs](https://github.com/radiatoryang/spring2017_vrstudio/blob/master/week04_controllers/Assets/scripts/InteractionPickup.cs) simplifies it via Valve's "InteractionSystem" which lets you 2D debug on your laptop too
+
+***
+***
+
 # WEEK 3: gaze power! due Feb 13
 ### watch VR design guidelines from Mike Alger for Google: ["VR Interface Design Pre-Visualisation Methods"](https://www.youtube.com/watch?v=id86HeV-Vb8), be ready to discuss:
 - are there any guidelines that strike you as "yes, perfect, this is so on point", and are there any that make you go "uhhhh no that's wrong"?
