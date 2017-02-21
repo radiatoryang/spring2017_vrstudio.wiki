@@ -22,16 +22,17 @@ homework goes below here
 
 - if you will be gone on Wednesday Feb 22, you should find a midterm / final project group right now!!
 
-### watch ["Designing for Room Scale VR"](https://www.youtube.com/watch?v=U8mku0JvuLI) by the Job Simulator devs (Owlchemy Labs) 
+### watch ["Designing for Room Scale VR"](https://www.youtube.com/watch?v=U8mku0JvuLI) by the Job Simulator devs (Owlchemy Labs)... discussion questions:
 
-- discussion questions TBA
+- what is "tomato presence"? based on your experience playing job simulator, do you think it's the right call?
+- this was from a talk in Oct 2015 (1 year and 4 months ago)... has anything changed since then? does any of this strike you as "obsolete"?
 
 ### make a SMALL and SIMPLE motion controller interaction prototype
 
 - use the controller interaction in an existing or a new prototype... remember, you have access to controller position, controller rotation, button presses, triggers, haptics (rumble), all of those are interesting
 - see in-class examples: 
    - [BasicPickup.cs](https://github.com/radiatoryang/spring2017_vrstudio/blob/master/week04_controllers/Assets/scripts/BasicPickup.cs) shows getting direct access to the controller to get specific buttons
-   - [InteractionPickup.cs](https://github.com/radiatoryang/spring2017_vrstudio/blob/master/week04_controllers/Assets/scripts/InteractionPickup.cs) simplifies it via Valve's "InteractionSystem" which lets you 2D debug on your laptop too
+   - [InteractionPickup.cs](https://github.com/radiatoryang/spring2017_vrstudio/blob/master/week04_controllers/Assets/scripts/InteractionPickup.cs) simplifies it via Valve's "InteractionSystem" which lets you 2D debug on your laptop too (UPDATE, 20 Feb: the "AttachedObjects.Count == 0" might break it for some people?)
    - if you're using the Valve InteractionSystem, make sure you read the [documentation PDF](https://github.com/radiatoryang/spring2017_vrstudio/blob/master/week04_controllers/Assets/SteamVR/InteractionSystem/InteractionSystem.pdf) to learn more about it
    - feel free to play with the other sample code that's included with the InteractionSystem... see /InteractionSystem/Samples/Scenes/
 
