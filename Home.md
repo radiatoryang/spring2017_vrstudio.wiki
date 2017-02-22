@@ -16,6 +16,27 @@ VR EQUIPMENT OPTIONS
 homework goes below here
 ***
 
+# WEEK 5: begin midterm proof-of-concept! due Feb 27
+
+### watch "Daydream Labs: Lessons from VR Prototyping" https://www.youtube.com/watch?v=lGUmTQgbiAY
+- which demo was the most amazing? which demo was the most bullshit?
+- at the end of the video, they present several possible design directions to explore: musical performance, architecture design, storytelling recordings, language education, furniture shopping... are any of these any good? what use-case do you see for these types of VR apps?
+
+### form a midterm group, build a proof of concept prototype
+- come up with an idea to prototype... you just saw how Google would choose different (small) ideas to prototype? do the same thing here.
+- unless it's your senior capstone or thesis, you must work in groups of 2-4 people
+- you can build off a previous assignment if you want, as long as you all agree to do so
+- prototype goals:
+    - figure out if ____ "works in VR"
+    - figure out if you like your group collaboration dynamic
+    - decide whether you want to pursue this / flesh it out / finish it as your final project
+- march 1: playtest
+- march 6: more playtests
+- march 8: midterm deliverable due; decide whether you want to keep working on it or not
+
+***
+***
+
 # WEEK 4: controllerz! due Feb 22
 
 ### NO CLASS ON MONDAY, FEB 20
