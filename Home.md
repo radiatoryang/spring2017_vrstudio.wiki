@@ -16,9 +16,15 @@ VR EQUIPMENT OPTIONS
 homework goes below here
 ***
 
-# WEEK 6: iterate and document midterm proof-of-concept, due March 10
+# WEEK 6: iterate and document midterm proof-of-concept, due March 6-10
 
-### midterm deliverable due March 10 (Friday)
+### (due March 6) read The Veldt by Ray Bradbury http://www.veddma.com/veddma/Veldt.htm ... be prepared to discuss:
+   - why is it called a Nursery? how do you program the Nursery?
+   - why does the story focus on a veldt? why not the arctic, or a desert? why do you think the author used a veldt?
+   - what do you think is the point of the story?
+   - this story was published in 1950; what was the popular technology of the 1950s? why are we reading it now?
+
+### (due March 10) midterm deliverable due on Friday
 - deliverable: a "proof of concept" 3-5 minute tech demo video, in-VR... as you demo, you should narrate aloud:
    - what is the project concept? what questions did you want to investigate via this prototype?
    - what were the problems you faced in prototyping it? did you solve those problems? if so, how?
@@ -26,11 +32,6 @@ homework goes below here
 - upload the video to YouTube or Vimeo, and link to it in the class Slack
 - on March 6 (Monday) we'll talk about documenting your project / recording it via OBS
 
-### read The Veldt by Ray Bradbury http://www.veddma.com/veddma/Veldt.htm ... be prepared to discuss:
-   - why is it called a Nursery? how do you program the Nursery?
-   - why does the story focus on a veldt? why not the arctic, or a desert? why do you think the author used a veldt?
-   - what do you think is the point of the story?
-   - this story was published in 1950; what was the popular technology of the 1950s? why are we reading it now?
 
 ***
 ***
