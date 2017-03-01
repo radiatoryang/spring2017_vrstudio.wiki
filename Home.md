@@ -28,7 +28,7 @@ homework goes below here
 - deliverable: a "proof of concept" 3-5 minute tech demo video, in-VR... as you demo, you should narrate aloud:
    - what is the project concept? what questions did you want to investigate via this prototype?
    - what were the problems you faced in prototyping it? did you solve those problems? if so, how?
-   - now what? will you change or recalibrate your research direction?
+   - now what? will you change your project direction? will you abandon it? why? etc.
 - upload the video to YouTube or Vimeo, and link to it in the class Slack
 - on March 6 (Monday) we'll talk about documenting your project / recording it via OBS
 
