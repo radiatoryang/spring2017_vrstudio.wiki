@@ -16,6 +16,23 @@ VR EQUIPMENT OPTIONS
 homework goes below here
 ***
 
+## VR RECORDING / DOCUMENTATION
+- example: https://www.youtube.com/watch?v=p0YxzgQG2-E
+- setup Vart, setup room scale, get it all ready
+- borrow a webcam from Brendan Byrne
+- setup the webcam, plug the USB in (if you need more USB slots, borrow a USB hub too)
+- start your VR app
+- start up OBS...
+   - STEP 1 add Video Sources: use Window Capture for your VR window, and use Video Capture Device for the webcam (if Window Capture doesn't work, you can also use Display Capture to just grab your entire screen)
+   - STEP 2 configure Audio: make sure it is picking up audio from Desktop mixer (your game) + a microphone (either from webcam, or the Vive)... (to configure mics, right-click on Speakers icon in Windows taskbar)
+   - STEP 3 verify Video File settings: click "Settings", make sure Output is set to MP4 (or MKV for really big files)
+   - when ready to record, click "Start Recording"
+- verify the video file (play it in VLC Player), make sure you got all the footage you need (you can trim in YouTube after you upload it)
+- upload it or copy it to a USB flash drive
+
+***
+***
+
 # WEEK 6: iterate and document midterm proof-of-concept, due March 6-10
 
 ### (due March 6) read The Veldt by Ray Bradbury http://www.veddma.com/veddma/Veldt.htm ... be prepared to discuss:
