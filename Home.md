@@ -6,12 +6,6 @@
 
 VR USABILITY AND DESIGN GUIDELINES: https://github.com/radiatoryang/spring2017_vrstudio/wiki/VR-usability-and-design-guidelines
 
-VR EQUIPMENT OPTIONS
-
-- Oculus DK2s (has no motion controller, but Brendan can check one out to you for the semester; see info and install guide in sidebar to the right -->)
-- HTC Vive CV1 (state of the art, but we only have 1 workstation setup so far, you CANNOT check this out for individual use, you have to use it near the library)
-- Google Cardboard (use your own phone; buy a viewer for $10-15 (cardboard) or $30 for a more durable plastic one like the ViewMaster; general public generally likes Cardboard much more than something intrusive like Vive, imo)
-
 ***
 homework goes below here
 ***
