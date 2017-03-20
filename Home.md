@@ -8,6 +8,17 @@ VR USABILITY AND DESIGN GUIDELINES: https://github.com/radiatoryang/spring2017_v
 homework goes below here
 ***
 
+# WEEK 8, HOMEWORK
+- install Maya 2017 for next week... free 3 year student licenses here: http://www.autodesk.com/education/free-software/all
+- watch Ways of Seeing pt 2 https://www.youtube.com/watch?v=m1GI8mNU5Sg
+- come up with final project plan
+    - define goals for the next 7 weeks
+    - define rough project timeline / milestones (week 11, week 14)
+    - begin thinking about your project in a critical sense: what is this saying about VR? does it agree/disagree with anyone? etc
+- (optional) watch rest of Being In The World (check Slack)
+
+***
+
 ## VR RECORDING / DOCUMENTATION
 - example: https://www.youtube.com/watch?v=p0YxzgQG2-E
 - setup Vart, setup room scale, get it all ready
