@@ -11,7 +11,7 @@ homework goes below here
 # WEEK 9 HOMEWORK
 - iterate on your project, aim to do an internal team-wide playtest next week
 - IMPORTANT: download and install Substance Painter for Monday, free 1 year license if you send them a photo of your NYU ID https://www.allegorithmic.com/buy/education
-- read "Narrative of Virtual Reality" by Marie-Laure Ryan ch 1 (see Slack for PDF)
+- read "The Two (and Thousand) Faces of the Virtual" by Marie-Laure Ryan ch 1 (see Slack for PDF), be ready to discuss in class on Monday
 
 ***
 
