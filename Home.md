@@ -8,6 +8,13 @@ VR USABILITY AND DESIGN GUIDELINES: https://github.com/radiatoryang/spring2017_v
 homework goes below here
 ***
 
+# WEEK 9 HOMEWORK
+- iterate on your project, aim to do an internal team-wide playtest next week
+- IMPORTANT: download and install Substance Painter for Monday, free 1 year license if you send them a photo of your NYU ID https://www.allegorithmic.com/buy/education
+- read "Narrative of Virtual Reality" by Marie-Laure Ryan ch 1 (see Slack for PDF)
+
+***
+
 # WEEK 8, HOMEWORK
 - install Maya 2017 for next week... free 3 year student licenses here: http://www.autodesk.com/education/free-software/all
 - watch Ways of Seeing pt 2 https://www.youtube.com/watch?v=m1GI8mNU5Sg
