@@ -8,6 +8,11 @@ VR USABILITY AND DESIGN GUIDELINES: https://github.com/radiatoryang/spring2017_v
 homework goes below here
 ***
 
+# WEEK 10 HOMEWORK
+- have a prototype ready to test class-wide on Thursday 4/12
+
+***
+
 # WEEK 9 HOMEWORK
 - iterate on your project, aim to do an internal team-wide playtest next week
 - IMPORTANT: download and install Substance Painter for Monday, free 1 year license if you send them a photo of your NYU ID https://www.allegorithmic.com/buy/education
