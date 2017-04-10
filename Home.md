@@ -8,8 +8,17 @@ VR USABILITY AND DESIGN GUIDELINES: https://github.com/radiatoryang/spring2017_v
 homework goes below here
 ***
 
+<!-- # WEEK 11 HOMEWORK, due 4/17
+- iterate on project
+- read "Coffeehouse Conversations pt. 1" by Douglas Hofstadter (PDF in Slack)
+    - what do they mean by "computational glasses" to understand a "simulated hurricane"? (pg. 4)
+    - "Why couldn't you build a machine that could feel nothing [...] but that could think and make complex decisions anyway?" (pg. 9)
+    - "To me, mistake making is a sign of high intelligence" -- what the heck does that mean? (pg. 14)
+***
+-->
+
 # WEEK 10 HOMEWORK
-- have a prototype ready to test class-wide on Thursday 4/12
+- have a prototype ready to test class-wide on Wednesday 4/12
 
 ***
 
