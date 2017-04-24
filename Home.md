@@ -8,6 +8,16 @@ VR USABILITY AND DESIGN GUIDELINES: https://github.com/radiatoryang/spring2017_v
 homework goes below here
 ***
 
+# WEEK 13 HOMEWORK, due 5/1
+- read Hamlet on the Holodeck (Janet Murray) ch. 4 "Immersion" (PDF in the Slack)
+
+***
+
+# WEEK 12 HOMEWORK, due 4/24
+- playtest on 4/24!!
+
+***
+
 # WEEK 11 HOMEWORK, due 4/17
 - if you haven't already, submit any end-of-year-show info to Robert by Wednesday night
 - iterate on final project
