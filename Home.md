@@ -14,6 +14,14 @@ homework goes below here
     - according to Murray, what is immersive (or not) about the Jurassic Park ride at Universal Studios? pg 107 (https://www.youtube.com/watch?v=dO31qha0gLQ)
     - according to Murray, what is immersive (or not) about the barn scene in "The Witness" (1985) with Harrison Ford? pg 121 (https://www.youtube.com/watch?v=vKM0nH6-NnI)
 
+# FINAL DELIVERABLE: 3-5 minute demo video, due May 15 (one week after last day of class)
+as you demo, you should narrate aloud:
+- what is the project concept? what questions did you want to investigate via this prototype?
+- what were the problems you faced in prototyping it? did you solve those problems? if so, how?
+- now what? will you change your project direction? will you abandon it? why? etc.
+
+upload the video to YouTube or Vimeo, and link me to it in the class Slack to turn it in
+
 ***
 
 # WEEK 12 HOMEWORK, due 4/24
