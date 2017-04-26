@@ -10,6 +10,9 @@ homework goes below here
 
 # WEEK 13 HOMEWORK, due 5/1
 - read Hamlet on the Holodeck (Janet Murray) ch. 4 "Immersion" (PDF in the Slack)
+    - what is immersion? (pg. 98)
+    - according to Murray, what is immersive (or not) about the Jurassic Park ride at Universal Studios? pg 107 (https://www.youtube.com/watch?v=dO31qha0gLQ)
+    - according to Murray, what is immersive (or not) about the barn scene in "The Witness" (1985) with Harrison Ford? pg 121 (https://www.youtube.com/watch?v=vKM0nH6-NnI)
 
 ***
 
