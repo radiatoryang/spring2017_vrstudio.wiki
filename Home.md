@@ -12,8 +12,8 @@ homework goes below here
 - read Hamlet on the Holodeck (Janet Murray) ch. 4 "Immersion" (PDF in the Slack)
     - what is immersion? (pg. 98) (compare: how does Mr. F. Lantz define immersion, and what does he think of it? https://www.youtube.com/watch?v=6JzNt1bSk_U)
     - according to Murray, what is immersive (or not) about the "believe in fairies" scene in Peter Pan? pg 100 (compare: https://www.youtube.com/watch?v=A6IKaLF4Fqc vs https://youtu.be/crfY4i1EEM8?t=2m30s vs https://www.youtube.com/watch?v=278ui3dh7lw )
-    - according to Murray, what is immersive (or not) about the Jurassic Park ride at Universal Studios? pg 107 (https://www.youtube.com/watch?v=dO31qha0gLQ)
-    - according to Murray, what is immersive (or not) about the barn scene in "The Witness" (1985) with Harrison Ford? pg 121 (https://www.youtube.com/watch?v=vKM0nH6-NnI)
+    - according to Murray, what is immersive (or not) about the Jurassic Park ride at Universal Studios? pg 107 (https://www.youtube.com/watch?v=dO31qha0gLQ)... what changes would make it much more, or much less, immersive?
+    - according to Murray, what is immersive (or not) about the barn scene in "The Witness" (1985) with Harrison Ford? pg 121 (https://www.youtube.com/watch?v=vKM0nH6-NnI)... is "arousal" immersive?
 
 # FINAL DELIVERABLE: 3-5 minute demo video, due May 15 (one week after last day of class)
 as you demo, you should narrate aloud:
