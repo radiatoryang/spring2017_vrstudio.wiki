@@ -8,7 +8,12 @@ VR USABILITY AND DESIGN GUIDELINES: https://github.com/radiatoryang/spring2017_v
 homework goes below here
 ***
 
+# WEEK 14 HOMEWORK, due 5/8
+- if you are showing in the end of year show, make sure you talk to the committee
+- turn in your final deliverable by May 15
+
 # WEEK 13 HOMEWORK, due 5/1
+- PLAYTEST ON MAY 3 (WEDNESDAY)
 - read Hamlet on the Holodeck (Janet Murray) ch. 4 "Immersion" (PDF in the Slack)
     - according to Murray, what is immersive (or not) about the "believe in fairies" scene in Peter Pan? pg 100, pg 115 (compare: https://www.youtube.com/watch?v=A6IKaLF4Fqc vs https://youtu.be/crfY4i1EEM8?t=2m30s vs https://www.youtube.com/watch?v=278ui3dh7lw )
     - according to Murray, what is immersive (or not) about the Jurassic Park ride at Universal Studios? pg 107 (https://www.youtube.com/watch?v=dO31qha0gLQ)... what changes would make it much more, or much less, immersive?
